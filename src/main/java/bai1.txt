@@ -1,0 +1,8 @@
+spring-boot-starter-web được gọi là “Starter” vì nó là một gói dependency tổng hợp, đã cấu hình sẵn cho việc phát triển ứng dụng web. Chỉ cần thêm một starter là có thể sử dụng ngay mà không cần tự khai báo nhiều thư viện riêng lẻ.
+
+Nó giúp không phải khai báo thủ công các thư viện như:
+
+* spring-web, spring-webmvc (xử lý web)
+* jackson (xử lý JSON)
+* tomcat-embed (server nhúng)
+* logging (ghi log)
